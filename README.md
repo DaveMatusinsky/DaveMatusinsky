@@ -11,13 +11,33 @@ Tvořím moderní weby pro **chovatelské stanice psů** – rychlé, přehledn�
 - ⚡ **Rychlé načítání** – statické weby hostované na Cloudflare
 - 🛠️ **Správa a úpravy** – nové vrhy a fotky doplním za vás
 
-## Nástroje a šablony zdarma
+## ✨ Před a po
 
-| Projekt | Popis | Ukázka |
+Jak se mění zastaralý web chovatelské stanice na moderní → **[interaktivní porovnání](https://davematusinsky.github.io/pred-a-po/)**
+
+## Šablony webů
+
+| Design | Styl | Ukázka |
 |---|---|---|
-| 🐾 [Šablona webu chovatelské stanice](https://github.com/DaveMatusinsky/sablona-chovatelske-stanice) | Moderní web stanice – psi, vrhy, štěňata, galerie, kontakt | [otevřít](https://davematusinsky.github.io/sablona-chovatelske-stanice/) |
-| 🐶 [Plánovač vrhu](https://github.com/DaveMatusinsky/planovac-vrhu) | Termín porodu a harmonogram od krytí po odběr, export do kalendáře | [otevřít](https://davematusinsky.github.io/planovac-vrhu/) |
-| 📜 [Generátor rodokmenu](https://github.com/DaveMatusinsky/generator-rodokmenu) | Rodokmen na tři generace s tiskem do PDF | [otevřít](https://davematusinsky.github.io/generator-rodokmenu/) |
+| 🌾 Zlatí retrívři | Svěží, přírodní | [otevřít](https://davematusinsky.github.io/sablona-chovatelske-stanice/) |
+| 🌲 Jezevčíci | Myslivecký, zemité barvy | [otevřít](https://davematusinsky.github.io/sablona-chovatelske-stanice/jezevcici.html) |
+| 🍒 Malá plemena | Hravý, pastelový | [otevřít](https://davematusinsky.github.io/sablona-chovatelske-stanice/mala-plemena.html) |
+| 🖤 Luxusní | Tmavý, elegantní | [otevřít](https://davematusinsky.github.io/sablona-chovatelske-stanice/luxus.html) |
+
+## Nástroje pro chovatele zdarma
+
+Všechny na jednom místě: **[nástroje pro chovatele](https://davematusinsky.github.io/nastroje-pro-chovatele/)**
+
+| Nástroj | K čemu je |
+|---|---|
+| 🐶 [Plánovač vrhu](https://davematusinsky.github.io/planovac-vrhu/) | Termín porodu a harmonogram od krytí po odběr |
+| ⚖️ [Váhy štěňat](https://davematusinsky.github.io/nastroje-pro-chovatele/vahy-stenat.html) | Denní váhy a graf růstu vrhu |
+| 📝 [Kupní smlouva](https://davematusinsky.github.io/nastroje-pro-chovatele/kupni-smlouva.html) | Smlouva na štěně připravená k tisku |
+| 💰 [Náklady na vrh](https://davematusinsky.github.io/nastroje-pro-chovatele/cena-vrhu.html) | Kolik stojí vrh a jedno štěně |
+| 🧬 [Koeficient příbuznosti](https://davematusinsky.github.io/nastroje-pro-chovatele/koeficient-pribuznosti.html) | COI plánovaného spojení |
+| 📜 [Generátor rodokmenu](https://davematusinsky.github.io/generator-rodokmenu/) | Rodokmen na tři generace do PDF |
+| 🐕 [Které plemeno se ke mně hodí?](https://davematusinsky.github.io/nastroje-pro-chovatele/kviz-plemeno.html) | Kvíz pro budoucí majitele |
+| 🎂 [Věk psa v lidských letech](https://davematusinsky.github.io/nastroje-pro-chovatele/vek-psa.html) | Přepočet podle velikosti plemene |
 
 ## Weby pro klienty
 
