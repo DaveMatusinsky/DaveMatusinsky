@@ -11,7 +11,15 @@ Tvořím moderní weby pro **chovatelské stanice psů** – rychlé, přehledn�
 - ⚡ **Rychlé načítání** – statické weby hostované na Cloudflare
 - 🛠️ **Správa a úpravy** – nové vrhy a fotky doplním za vás
 
-## Ukázky
+## Nástroje a šablony zdarma
+
+| Projekt | Popis | Ukázka |
+|---|---|---|
+| 🐾 [Šablona webu chovatelské stanice](https://github.com/DaveMatusinsky/sablona-chovatelske-stanice) | Moderní web stanice – psi, vrhy, štěňata, galerie, kontakt | [otevřít](https://davematusinsky.github.io/sablona-chovatelske-stanice/) |
+| 🐶 [Plánovač vrhu](https://github.com/DaveMatusinsky/planovac-vrhu) | Termín porodu a harmonogram od krytí po odběr, export do kalendáře | [otevřít](https://davematusinsky.github.io/planovac-vrhu/) |
+| 📜 [Generátor rodokmenu](https://github.com/DaveMatusinsky/generator-rodokmenu) | Rodokmen na tři generace s tiskem do PDF | [otevřít](https://davematusinsky.github.io/generator-rodokmenu/) |
+
+## Weby pro klienty
 
 | Projekt | Popis |
 |---|---|
@@ -24,6 +32,7 @@ Tvořím moderní weby pro **chovatelské stanice psů** – rychlé, přehledn�
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat&logo=cloudflare&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat&logo=githubpages&logoColor=white)
 
 ## Kontakt
 
