@@ -38,6 +38,7 @@ Všechny na jednom místě: **[nástroje pro chovatele](https://davematusinsky.g
 | 📜 [Generátor rodokmenu](https://davematusinsky.github.io/generator-rodokmenu/) | Rodokmen na tři generace do PDF |
 | 🐕 [Které plemeno se ke mně hodí?](https://davematusinsky.github.io/nastroje-pro-chovatele/kviz-plemeno.html) | Kvíz pro budoucí majitele |
 | 🎂 [Věk psa v lidských letech](https://davematusinsky.github.io/nastroje-pro-chovatele/vek-psa.html) | Přepočet podle velikosti plemene |
+| 🧺 [Výbavička pro nové štěně](https://davematusinsky.github.io/nastroje-pro-chovatele/vybava-stene.html) | Co připravit před odběrem štěněte |
 
 ## Weby pro klienty
 
